@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Environments
+.venv/
+.env
+
+# Large artifacts (datasets, model weights, caches, run outputs)
+data/
+models/*
+!models/MODEL.md
+results/
+*.log
+
+# Jupyter
+.ipynb_checkpoints/
